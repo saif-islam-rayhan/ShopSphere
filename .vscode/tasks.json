@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Backend - FastAPI Server",
+			"type": "shell",
+			"command": "cd /home/rayhan/Documents/Shopverse/backend && python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload",
+			"isBackground": true
+		},
+		{
+			"label": "Frontend - Vite Dev Server",
+			"type": "shell",
+			"command": "cd /home/rayhan/Documents/Shopverse/frontend && npm run dev",
+			"isBackground": true
+		},
+		{
+			"label": "Backend - FastAPI (Fixed CORS)",
+			"type": "shell",
+			"command": "cd /home/rayhan/Documents/Shopverse/backend && python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload",
+			"isBackground": true
+		}
+	]
+}

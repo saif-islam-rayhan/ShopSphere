@@ -1,0 +1,41 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-dotenv==1.0.0
+motor==3.3.2
+pymongo==4.6.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+bcrypt==4.1.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+email-validator==2.1.0
+httpx==0.25.2
+aiohttp==3.9.1
+python-multipart==0.0.6
+fastapi-cors==0.0.6
+
+# Production & Monitoring
+python-json-logger==2.0.7
+prometheus-client==0.19.0
+sentry-sdk==1.39.1
+
+# Async utilities
+asyncpg==0.29.0
+aiosqlite==0.19.0
+
+# Caching (for future use)
+redis==5.0.1
+aioredis==2.0.1
+
+# Rate limiting
+slowapi==0.1.9
+
+# Security
+cryptography==41.0.7
+pydantic-extra-types==2.4.1
+
+# Testing (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
